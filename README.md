@@ -101,10 +101,6 @@ This Arduino-based project is a **smart autonomous robot** designed for **retail
 5. Place obstacles to test robot navigation.
 
 
-## 📸 Demo 
-
-<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/77d08014-0991-4d2a-8ab4-ef3e98ca1c0e" />
-
 ---
 
 ## 👨‍💻 Author
