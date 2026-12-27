@@ -4,6 +4,9 @@
 
 This Arduino-based project is a **smart autonomous robot** designed for **retail and warehouse assistance**. It combines **ultrasonic obstacle avoidance** with a **barcode scanner** and **LCD display** to identify products and show their details in real-time.
 
+<img width="930" height="795" alt="robot" src="https://github.com/user-attachments/assets/fab4d14a-e7f9-43ce-8402-413bdb6fbded" />
+
+
 ---
 
 ## 📦 Features
